@@ -1,0 +1,1452 @@
+{
+  "columbus579": [
+    {
+      "unit": "1804",
+      "building": "50-columbus",
+      "size": "545",
+      "available_date": "2027-01-06",
+      "floorplan_type": "studio",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 3400,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:52:27"
+        }
+      ]
+    },
+    {
+      "unit": "2604",
+      "building": "50-columbus",
+      "size": "545",
+      "available_date": "2027-02-22",
+      "floorplan_type": "studio",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 3440,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:52:27"
+        }
+      ]
+    },
+    {
+      "unit": "512",
+      "building": "50-columbus",
+      "size": "617",
+      "available_date": "2027-01-29",
+      "floorplan_type": "studio",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 3370,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:52:31"
+        }
+      ]
+    },
+    {
+      "unit": "1106",
+      "building": "50-columbus",
+      "size": "715",
+      "available_date": "2027-01-16",
+      "floorplan_type": "1b1b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 3530,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:52:35"
+        }
+      ]
+    },
+    {
+      "unit": "905",
+      "building": "50-columbus",
+      "size": "837",
+      "available_date": "2027-02-06",
+      "floorplan_type": "1b1b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 4295,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:52:39"
+        }
+      ]
+    },
+    {
+      "unit": "2912",
+      "building": "50-columbus",
+      "size": "840",
+      "available_date": "1900-01-01",
+      "floorplan_type": "1b1b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 4230,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:52:42"
+        }
+      ]
+    },
+    {
+      "unit": "ph08",
+      "building": "70-columbus",
+      "size": "474",
+      "available_date": "1900-01-01",
+      "floorplan_type": "studio",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 3760,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:52:51"
+        }
+      ]
+    },
+    {
+      "unit": "4608",
+      "building": "70-columbus",
+      "size": "474",
+      "available_date": "2026-12-16",
+      "floorplan_type": "studio",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 3710,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:52:51"
+        }
+      ]
+    },
+    {
+      "unit": "3612",
+      "building": "70-columbus",
+      "size": "659",
+      "available_date": "2027-02-08",
+      "floorplan_type": "1b1b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 3875,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:52:54"
+        }
+      ]
+    },
+    {
+      "unit": "3801",
+      "building": "70-columbus",
+      "size": "660",
+      "available_date": "2027-01-23",
+      "floorplan_type": "1b1b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 3940,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:52:58"
+        }
+      ]
+    },
+    {
+      "unit": "3509",
+      "building": "70-columbus",
+      "size": "662",
+      "available_date": "2027-02-18",
+      "floorplan_type": "1b1b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 3955,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:53:02"
+        }
+      ]
+    },
+    {
+      "unit": "4404",
+      "building": "70-columbus",
+      "size": "905",
+      "available_date": "2027-02-17",
+      "floorplan_type": "2b2b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 5700,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:53:06"
+        }
+      ]
+    },
+    {
+      "unit": "2402",
+      "building": "70-columbus",
+      "size": "998",
+      "available_date": "2027-02-10",
+      "floorplan_type": "2b2b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 5590,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:53:09"
+        }
+      ]
+    },
+    {
+      "unit": "4902",
+      "building": "70-columbus",
+      "size": "998",
+      "available_date": "2027-02-21",
+      "floorplan_type": "2b2b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 6115,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:53:09"
+        }
+      ]
+    },
+    {
+      "unit": "3001",
+      "building": "90-columbus",
+      "size": "690",
+      "available_date": "2026-12-11",
+      "floorplan_type": "1b1b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 4080,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:53:17"
+        }
+      ]
+    },
+    {
+      "unit": "1206",
+      "building": "90-columbus",
+      "size": "692",
+      "available_date": "2027-02-21",
+      "floorplan_type": "1b1b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 3890,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:53:21"
+        }
+      ]
+    },
+    {
+      "unit": "3008",
+      "building": "90-columbus",
+      "size": "697",
+      "available_date": "2027-02-22",
+      "floorplan_type": "1b1b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 4185,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:53:25"
+        }
+      ]
+    },
+    {
+      "unit": "4105",
+      "building": "90-columbus",
+      "size": "701",
+      "available_date": "2026-12-28",
+      "floorplan_type": "1b1b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 4375,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:53:28"
+        }
+      ]
+    },
+    {
+      "unit": "3708",
+      "building": "90-columbus",
+      "size": "704",
+      "available_date": "1900-01-01",
+      "floorplan_type": "1b1b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 4535,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:53:33"
+        }
+      ]
+    },
+    {
+      "unit": "3606",
+      "building": "90-columbus",
+      "size": "708",
+      "available_date": "1900-01-01",
+      "floorplan_type": "1b1b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 4290,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:53:37"
+        }
+      ]
+    },
+    {
+      "unit": "3711",
+      "building": "90-columbus",
+      "size": "998",
+      "available_date": "2026-12-11",
+      "floorplan_type": "2b2b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 5560,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:53:41"
+        }
+      ]
+    },
+    {
+      "unit": "705",
+      "building": "90-columbus",
+      "size": "1055",
+      "available_date": "2027-02-22",
+      "floorplan_type": "2b2b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 5670,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:53:45"
+        }
+      ]
+    },
+    {
+      "unit": "2610",
+      "building": "90-columbus",
+      "size": "1059",
+      "available_date": "2027-01-09",
+      "floorplan_type": "2b2b",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": 5550,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:53:48"
+        }
+      ]
+    }
+  ],
+  "haus25": [
+    {
+      "unit": "H25-0604",
+      "building": "Haus25",
+      "size": 527,
+      "available_date": "2027-01-30",
+      "floorplan_type": "0 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_S7A.png",
+      "floorplan_note": "Floorplan: H25-S07a",
+      "prices": [
+        {
+          "price": 3370,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:05"
+        }
+      ]
+    },
+    {
+      "unit": "H25-2404",
+      "building": "Haus25",
+      "size": 527,
+      "available_date": "2027-01-30",
+      "floorplan_type": "0 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_S7A.png",
+      "floorplan_note": "Floorplan: H25-S07a",
+      "prices": [
+        {
+          "price": 3495,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:05"
+        }
+      ]
+    },
+    {
+      "unit": "H25-2704",
+      "building": "Haus25",
+      "size": 527,
+      "available_date": "2023-09-25",
+      "floorplan_type": "0 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_S7A.png",
+      "floorplan_note": "Floorplan: H25-S07a",
+      "prices": [
+        {
+          "price": 3525,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:05"
+        }
+      ]
+    },
+    {
+      "unit": "H25-3804",
+      "building": "Haus25",
+      "size": 527,
+      "available_date": "2026-12-07",
+      "floorplan_type": "0 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_S7A.png",
+      "floorplan_note": "Floorplan: H25-S07a",
+      "prices": [
+        {
+          "price": 3655,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:05"
+        }
+      ]
+    },
+    {
+      "unit": "H25-3113",
+      "building": "Haus25",
+      "size": 475,
+      "available_date": "2026-12-26",
+      "floorplan_type": "0 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_S4.png",
+      "floorplan_note": "Floorplan: H25-S04",
+      "prices": [
+        {
+          "price": 3455,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:06"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4113",
+      "building": "Haus25",
+      "size": 475,
+      "available_date": "2026-12-30",
+      "floorplan_type": "0 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_S4.png",
+      "floorplan_note": "Floorplan: H25-S04",
+      "prices": [
+        {
+          "price": 3590,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:06"
+        }
+      ]
+    },
+    {
+      "unit": "H25-5113",
+      "building": "Haus25",
+      "size": 475,
+      "available_date": "2026-11-10",
+      "floorplan_type": "0 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_S4.png",
+      "floorplan_note": "Floorplan: H25-S04",
+      "prices": [
+        {
+          "price": 3740,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:06"
+        }
+      ]
+    },
+    {
+      "unit": "H25-3516",
+      "building": "Haus25",
+      "size": 466,
+      "available_date": "2026-12-19",
+      "floorplan_type": "0 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_S3.png",
+      "floorplan_note": "Floorplan: H25-S03",
+      "prices": [
+        {
+          "price": 3625,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:07"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4302",
+      "building": "Haus25",
+      "size": 444,
+      "available_date": "2026-11-03",
+      "floorplan_type": "0 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_S1.png",
+      "floorplan_note": "Floorplan: H25-S01",
+      "prices": [
+        {
+          "price": 3690,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:08"
+        }
+      ]
+    },
+    {
+      "unit": "H25-2511",
+      "building": "Haus25",
+      "size": 478,
+      "available_date": "2027-02-22",
+      "floorplan_type": "0 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_S5.png",
+      "floorplan_note": "Floorplan: H25-S05",
+      "prices": [
+        {
+          "price": 3710,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:09"
+        }
+      ]
+    },
+    {
+      "unit": "H25-2811",
+      "building": "Haus25",
+      "size": 478,
+      "available_date": "2027-01-20",
+      "floorplan_type": "0 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_S5.png",
+      "floorplan_note": "Floorplan: H25-S05",
+      "prices": [
+        {
+          "price": 3740,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:09"
+        }
+      ]
+    },
+    {
+      "unit": "H25-0401",
+      "building": "Haus25",
+      "size": 575,
+      "available_date": "2026-12-30",
+      "floorplan_type": "0 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_S8B.png",
+      "floorplan_note": "Floorplan: H25-S08b",
+      "prices": [
+        {
+          "price": 3755,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:10"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4801",
+      "building": "Haus25",
+      "size": 575,
+      "available_date": "2027-01-26",
+      "floorplan_type": "0 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_S8B.png",
+      "floorplan_note": "Floorplan: H25-S08b",
+      "prices": [
+        {
+          "price": 4200,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:10"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4201",
+      "building": "Haus25",
+      "size": 545,
+      "available_date": "2027-02-08",
+      "floorplan_type": "0 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_S8A.png",
+      "floorplan_note": "Floorplan: H25-S08a",
+      "prices": [
+        {
+          "price": 4040,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:10"
+        }
+      ]
+    },
+    {
+      "unit": "H25-2105",
+      "building": "Haus25",
+      "size": 685,
+      "available_date": "2027-01-07",
+      "floorplan_type": "1 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_A7.png",
+      "floorplan_note": "Floorplan: H25-A07",
+      "prices": [
+        {
+          "price": 4635,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:11"
+        }
+      ]
+    },
+    {
+      "unit": "H25-1202",
+      "building": "Haus25",
+      "size": 799,
+      "available_date": "2027-02-15",
+      "floorplan_type": "1 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_A9.png",
+      "floorplan_note": "Floorplan: H25-A09",
+      "prices": [
+        {
+          "price": 4805,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:12"
+        }
+      ]
+    },
+    {
+      "unit": "H25-1402",
+      "building": "Haus25",
+      "size": 799,
+      "available_date": "2026-12-07",
+      "floorplan_type": "1 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_A9.png",
+      "floorplan_note": "Floorplan: H25-A09",
+      "prices": [
+        {
+          "price": 4810,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:12"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4117",
+      "building": "Haus25",
+      "size": 675,
+      "available_date": "2027-01-02",
+      "floorplan_type": "1 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_A2.png",
+      "floorplan_note": "Floorplan: H25-A02",
+      "prices": [
+        {
+          "price": 4865,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:13"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4517",
+      "building": "Haus25",
+      "size": 675,
+      "available_date": "2026-11-30",
+      "floorplan_type": "1 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_A2.png",
+      "floorplan_note": "Floorplan: H25-A02",
+      "prices": [
+        {
+          "price": 4925,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:13"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4617",
+      "building": "Haus25",
+      "size": 675,
+      "available_date": "2026-10-09",
+      "floorplan_type": "1 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_A2.png",
+      "floorplan_note": "Floorplan: H25-A02",
+      "prices": [
+        {
+          "price": 4940,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:13"
+        }
+      ]
+    },
+    {
+      "unit": "H25-5017",
+      "building": "Haus25",
+      "size": 675,
+      "available_date": "2026-11-06",
+      "floorplan_type": "1 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_A2.png",
+      "floorplan_note": "Floorplan: H25-A02",
+      "prices": [
+        {
+          "price": 5000,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:13"
+        }
+      ]
+    },
+    {
+      "unit": "H25-5317",
+      "building": "Haus25",
+      "size": 675,
+      "available_date": "2026-11-11",
+      "floorplan_type": "1 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_A2.png",
+      "floorplan_note": "Floorplan: H25-A02",
+      "prices": [
+        {
+          "price": 5095,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:13"
+        }
+      ]
+    },
+    {
+      "unit": "H25-1015",
+      "building": "Haus25",
+      "size": 809,
+      "available_date": "2026-12-01",
+      "floorplan_type": "1 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_A11.png",
+      "floorplan_note": "Floorplan: H25-A11",
+      "prices": [
+        {
+          "price": 5270,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:15"
+        }
+      ]
+    },
+    {
+      "unit": "H25-2915",
+      "building": "Haus25",
+      "size": 809,
+      "available_date": "2027-02-16",
+      "floorplan_type": "1 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_A11.png",
+      "floorplan_note": "Floorplan: H25-A11",
+      "prices": [
+        {
+          "price": 5430,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:15"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4802",
+      "building": "Haus25",
+      "size": 785,
+      "available_date": "2027-01-24",
+      "floorplan_type": "1 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_A8B.png",
+      "floorplan_note": "Floorplan: H25-A08b",
+      "prices": [
+        {
+          "price": 5300,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:16"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4312",
+      "building": "Haus25",
+      "size": 665,
+      "available_date": "2026-10-31",
+      "floorplan_type": "1 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_A1.png",
+      "floorplan_note": "Floorplan: H25-A01",
+      "prices": [
+        {
+          "price": 5380,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:17"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4512",
+      "building": "Haus25",
+      "size": 744,
+      "available_date": "2026-11-21",
+      "floorplan_type": "1 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_A5.png",
+      "floorplan_note": "Floorplan: H25-A05",
+      "prices": [
+        {
+          "price": 5505,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:17"
+        }
+      ]
+    },
+    {
+      "unit": "H25-5112",
+      "building": "Haus25",
+      "size": 744,
+      "available_date": "2026-11-15",
+      "floorplan_type": "1 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_A5.png",
+      "floorplan_note": "Floorplan: H25-A05",
+      "prices": [
+        {
+          "price": 5595,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:17"
+        }
+      ]
+    },
+    {
+      "unit": "H25-3011",
+      "building": "Haus25",
+      "size": 865,
+      "available_date": "2027-01-21",
+      "floorplan_type": "1 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_A15.png",
+      "floorplan_note": "Floorplan: H25-A15",
+      "prices": [
+        {
+          "price": 6625,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:18"
+        }
+      ]
+    },
+    {
+      "unit": "H25-2418",
+      "building": "Haus25",
+      "size": 1003,
+      "available_date": "2027-01-16",
+      "floorplan_type": "2 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_B2.png",
+      "floorplan_note": "Floorplan: H25-B02",
+      "prices": [
+        {
+          "price": 6235,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:19"
+        }
+      ]
+    },
+    {
+      "unit": "H25-5218",
+      "building": "Haus25",
+      "size": 1003,
+      "available_date": "2026-10-07",
+      "floorplan_type": "2 bed, 1 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_B2.png",
+      "floorplan_note": "Floorplan: H25-B02",
+      "prices": [
+        {
+          "price": 6605,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:19"
+        }
+      ]
+    },
+    {
+      "unit": "H25-3406",
+      "building": "Haus25",
+      "size": 1113,
+      "available_date": "2027-01-19",
+      "floorplan_type": "2 bed, 2 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_B5.png",
+      "floorplan_note": "Floorplan: H25-B05",
+      "prices": [
+        {
+          "price": 7035,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:20"
+        }
+      ]
+    },
+    {
+      "unit": "H25-1907",
+      "building": "Haus25",
+      "size": 1181,
+      "available_date": "2026-11-05",
+      "floorplan_type": "2 bed, 2 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_B6.png",
+      "floorplan_note": "Floorplan: H25-B06",
+      "prices": [
+        {
+          "price": 7050,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:21"
+        }
+      ]
+    },
+    {
+      "unit": "H25-2307",
+      "building": "Haus25",
+      "size": 1181,
+      "available_date": "2026-11-07",
+      "floorplan_type": "2 bed, 2 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_B6.png",
+      "floorplan_note": "Floorplan: H25-B06",
+      "prices": [
+        {
+          "price": 7090,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:21"
+        }
+      ]
+    },
+    {
+      "unit": "H25-3803",
+      "building": "Haus25",
+      "size": 1245,
+      "available_date": "2027-02-04",
+      "floorplan_type": "2 bed, 2 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_B10B.png",
+      "floorplan_note": "Floorplan: H25-B10b",
+      "prices": [
+        {
+          "price": 7165,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:22"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4203",
+      "building": "Haus25",
+      "size": 1245,
+      "available_date": "2027-01-09",
+      "floorplan_type": "2 bed, 2 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_B10B.png",
+      "floorplan_note": "Floorplan: H25-B10b",
+      "prices": [
+        {
+          "price": 7225,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:22"
+        }
+      ]
+    },
+    {
+      "unit": "H25-3111",
+      "building": "Haus25",
+      "size": 1213,
+      "available_date": "2027-01-02",
+      "floorplan_type": "2 bed, 2 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_B10A.png",
+      "floorplan_note": "Floorplan: H25-B10a",
+      "prices": [
+        {
+          "price": 7245,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:23"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4111",
+      "building": "Haus25",
+      "size": 1213,
+      "available_date": "2026-10-04",
+      "floorplan_type": "2 bed, 2 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_B10A.png",
+      "floorplan_note": "Floorplan: H25-B10a",
+      "prices": [
+        {
+          "price": 7380,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:23"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4911",
+      "building": "Haus25",
+      "size": 1133,
+      "available_date": "2026-07-30",
+      "floorplan_type": "2 bed, 2 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_B9.png",
+      "floorplan_note": "Floorplan: H25-B09",
+      "prices": [
+        {
+          "price": 7350,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:24"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4615",
+      "building": "Haus25",
+      "size": 1120,
+      "available_date": "2026-11-06",
+      "floorplan_type": "2 bed, 2 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_B7.png",
+      "floorplan_note": "Floorplan: H25-B07",
+      "prices": [
+        {
+          "price": 7920,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:25"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4715",
+      "building": "Haus25",
+      "size": 1120,
+      "available_date": "2026-12-19",
+      "floorplan_type": "2 bed, 2 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_B7.png",
+      "floorplan_note": "Floorplan: H25-B07",
+      "prices": [
+        {
+          "price": 7935,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:25"
+        }
+      ]
+    },
+    {
+      "unit": "H25-1708",
+      "building": "Haus25",
+      "size": 1503,
+      "available_date": "2026-12-11",
+      "floorplan_type": "3 bed, 2 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_C2.png",
+      "floorplan_note": "Floorplan: H25-C02",
+      "prices": [
+        {
+          "price": 9760,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:26"
+        }
+      ]
+    },
+    {
+      "unit": "H25-2108",
+      "building": "Haus25",
+      "size": 1503,
+      "available_date": "2027-01-19",
+      "floorplan_type": "3 bed, 2 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_C2.png",
+      "floorplan_note": "Floorplan: H25-C02",
+      "prices": [
+        {
+          "price": 9800,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:26"
+        }
+      ]
+    },
+    {
+      "unit": "H25-4814",
+      "building": "Haus25",
+      "size": 1411,
+      "available_date": "2026-11-25",
+      "floorplan_type": "3 bed, 2 bath",
+      "floorplan_link": "https://verisresidential.com/wp-content/uploads/apartment-images/201477/Veris_H25_Floorplan_C1.png",
+      "floorplan_note": "Floorplan: H25-C01",
+      "prices": [
+        {
+          "price": 11740,
+          "price_range": "",
+          "date_fetched": "2026-12-05 16:54:27"
+        }
+      ]
+    }
+  ],
+  "1grove": [],
+  "warrenatyork": [],
+  "18park": [
+    {
+      "unit": "1035",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2026-12-21",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "3420.00",
+          "price_range": "3420.00 - -3750.00",
+          "date_fetched": "2026-12-05 16:55:05"
+        }
+      ]
+    },
+    {
+      "unit": "1044",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2026-12-26",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "3565.00",
+          "price_range": "3565.00 - -3905.00",
+          "date_fetched": "2026-12-05 16:55:05"
+        }
+      ]
+    },
+    {
+      "unit": "1040",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2026-12-28",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "3565.00",
+          "price_range": "3565.00 - -3895.00",
+          "date_fetched": "2026-12-05 16:55:05"
+        }
+      ]
+    },
+    {
+      "unit": "0940",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2027-01-23",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "3615.00",
+          "price_range": "3615.00 - -3960.00",
+          "date_fetched": "2026-12-05 16:55:05"
+        }
+      ]
+    },
+    {
+      "unit": "0442",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2027-01-31",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "3470.00",
+          "price_range": "3470.00 - -3800.00",
+          "date_fetched": "2026-12-05 16:55:05"
+        }
+      ]
+    },
+    {
+      "unit": "0601",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "1970-01-01",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "4690.00",
+          "price_range": "4690.00 - -5120.00",
+          "date_fetched": "2026-12-05 16:55:09"
+        }
+      ]
+    },
+    {
+      "unit": "0917",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "1970-01-01",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "4710.00",
+          "price_range": "4710.00 - -5140.00",
+          "date_fetched": "2026-12-05 16:55:09"
+        }
+      ]
+    },
+    {
+      "unit": "0309",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2026-12-15",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "4975.00",
+          "price_range": "4975.00 - -5440.00",
+          "date_fetched": "2026-12-05 16:55:09"
+        }
+      ]
+    },
+    {
+      "unit": "0929",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2027-01-07",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "4905.00",
+          "price_range": "4905.00 - -5395.00",
+          "date_fetched": "2026-12-05 16:55:09"
+        }
+      ]
+    },
+    {
+      "unit": "1015",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2027-02-04",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "4920.00",
+          "price_range": "4920.00 - -5420.00",
+          "date_fetched": "2026-12-05 16:55:09"
+        }
+      ]
+    },
+    {
+      "unit": "0522",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2027-02-07",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "4990.00",
+          "price_range": "4990.00 - -5470.00",
+          "date_fetched": "2026-12-05 16:55:09"
+        }
+      ]
+    },
+    {
+      "unit": "0822",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2027-02-07",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "5060.00",
+          "price_range": "5060.00 - -5545.00",
+          "date_fetched": "2026-12-05 16:55:09"
+        }
+      ]
+    }
+  ],
+  "235grand": [
+    {
+      "unit": "0423",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "1970-01-01",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "3825.00",
+          "price_range": "3825.00 - -4235.00",
+          "date_fetched": "2026-12-05 16:55:26"
+        }
+      ]
+    },
+    {
+      "unit": "1702",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "1970-01-01",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "3740.00",
+          "price_range": "3740.00 - -4145.00",
+          "date_fetched": "2026-12-05 16:55:26"
+        }
+      ]
+    },
+    {
+      "unit": "2604",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "1970-01-01",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "3710.00",
+          "price_range": "3710.00 - -4115.00",
+          "date_fetched": "2026-12-05 16:55:26"
+        }
+      ]
+    },
+    {
+      "unit": "0225",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2026-12-07",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "3775.00",
+          "price_range": "3775.00 - -4205.00",
+          "date_fetched": "2026-12-05 16:55:26"
+        }
+      ]
+    },
+    {
+      "unit": "3108",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2026-12-07",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "3920.00",
+          "price_range": "3920.00 - -4360.00",
+          "date_fetched": "2026-12-05 16:55:26"
+        }
+      ]
+    },
+    {
+      "unit": "3904",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2026-12-20",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "3895.00",
+          "price_range": "3895.00 - -4305.00",
+          "date_fetched": "2026-12-05 16:55:26"
+        }
+      ]
+    },
+    {
+      "unit": "1904",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2027-01-07",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "3765.00",
+          "price_range": "3765.00 - -4195.00",
+          "date_fetched": "2026-12-05 16:55:26"
+        }
+      ]
+    },
+    {
+      "unit": "4502",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2027-01-23",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "4025.00",
+          "price_range": "4025.00 - -4450.00",
+          "date_fetched": "2026-12-05 16:55:26"
+        }
+      ]
+    },
+    {
+      "unit": "3201",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2027-02-06",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "4075.00",
+          "price_range": "4075.00 - -4500.00",
+          "date_fetched": "2026-12-05 16:55:26"
+        }
+      ]
+    },
+    {
+      "unit": "0522",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2027-02-07",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "3975.00",
+          "price_range": "3975.00 - -4390.00",
+          "date_fetched": "2026-12-05 16:55:27"
+        }
+      ]
+    },
+    {
+      "unit": "2208",
+      "building": "235Grand",
+      "size": 0,
+      "available_date": "2027-02-08",
+      "floorplan_type": "",
+      "floorplan_link": "",
+      "floorplan_note": "",
+      "prices": [
+        {
+          "price": "3910.00",
+          "price_range": "3910.00 - -4315.00",
+          "date_fetched": "2026-12-05 16:55:27"
+        }
+      ]
+    }
+  ]
+}
